@@ -76,7 +76,7 @@ const ProductImage = memo(function ProductImage({
     <button
       onClick={onToggleDescription}
       type="button"
-      className="absolute z-30 bg-bg-secondary p-1 bottom-0 right-0"
+      className="absolute z-30 bg-bg-secondary p-1 bottom-0 right-0 transition-all duration-200 hover:bg-bg-tertiary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-1 focus-visible:ring-blue-500"
       aria-label={showDescription ? "Hide description" : "Show description"}
       style={{
         borderRadius: "8px 0 7px 0px",
@@ -164,7 +164,7 @@ export function ProductCard({
   }, []);
 
   return (
-    <div className="p-4 w-full sm:w-[260px] border border-border-tertiary bg-bg-primary rounded-lg flex flex-col">
+    <div className="p-4 w-full sm:w-[260px] border border-border-tertiary bg-bg-primary rounded-lg flex flex-col transition-all duration-300 hover:border-border-primary hover:shadow-md hover:scale-105 focus-within:ring-2 focus-within:ring-offset-1 focus-within:ring-blue-500">
       <ProductImage
         image={image}
         name={name}
@@ -218,7 +218,7 @@ export function ProductCard({
                 setQuantity(1);
               }}
               variant="secondary"
-              className="w-full"
+              className="w-full focus-visible:ring-2 focus-visible:ring-offset-1 focus-visible:ring-blue-500 transition-all duration-200"
               iconPlacement="right"
               effect="expandIcon"
               icon={<ArrowRight className="w-5 h-5" />}
@@ -241,7 +241,7 @@ export function ProductCard({
               onDecrement={handleDecrement}
             />
             <Button
-              className="w-full"
+              className="w-full focus-visible:ring-2 focus-visible:ring-offset-1 focus-visible:ring-blue-500 transition-all duration-200"
               variant="secondary"
               onClick={handleCheckout}
             >
